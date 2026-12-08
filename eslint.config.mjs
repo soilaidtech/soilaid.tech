@@ -20,17 +20,18 @@ const compat = new FlatCompat({
 })
 
 const eslintConfig = [
+	{
+		ignores: ['.next/**', '**/node_modules/**'],
+	},
 	...compat.extends(
 		'next/core-web-vitals',
 		'next/typescript',
 		'plugin:storybook/recommended',
-		'airbnb-base',
 		'plugin:react/recommended',
 		'prettier'
 	),
 	eslint.configs.recommended,
 	{
-		ignores: ['!.storybook'],
 		rules: {
 			indent: 'error',
 			'import/no-extraneous-dependencies': [
@@ -123,6 +124,24 @@ const eslintConfig = [
 	//     },
 	//   },
 	// },
+	{
+		files: ['**/*.{ts,tsx,mts,cts}'],
+		rules: {
+			'no-unused-vars': 'off',
+			'@typescript-eslint/no-unused-vars': 'error',
+		},
+	},
+	{
+		files: [
+			'**/__tests__/**/*.{js,jsx,ts,tsx}',
+			'**/*.{test,spec}.{js,jsx,ts,tsx}',
+		],
+		languageOptions: {
+			globals: {
+				...globals.jest,
+			},
+		},
+	},
 	eslintPluginPrettierRecommended,
 ]
 

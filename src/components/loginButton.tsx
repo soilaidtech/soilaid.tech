@@ -1,5 +1,3 @@
 export default function LoginButton() {
-    return (
-        <button type="button">Login</button>
-    );
+	return <button type="button">Login</button>
 }

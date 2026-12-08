@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-// eslint-disable-next-line camelcase
+
 import localFont from 'next/font/local'
 import '@/styles/globals.css'
 import React from 'react'
