@@ -124,6 +124,13 @@ const eslintConfig = [
 	//     },
 	//   },
 	// },
+	{
+		files: ['**/*.{ts,tsx,mts,cts}'],
+		rules: {
+			'no-unused-vars': 'off',
+			'@typescript-eslint/no-unused-vars': 'error',
+		},
+	},
 	eslintPluginPrettierRecommended,
 ]
 
