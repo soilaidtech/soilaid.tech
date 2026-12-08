@@ -9,6 +9,7 @@
     "type-check": "tsc --noEmit",
     "lint": "npm run lint:eslint",
     "lint:eslint": "eslint --max-warnings=0 \"src/**/*.{js,jsx,ts,tsx}\"",
+    "lint:fix": "eslint --fix \"src/**/*.{js,jsx,ts,tsx}\"",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "storybook": "storybook dev -p 6006",
