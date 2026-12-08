@@ -3,7 +3,7 @@
 import { FC } from 'react'
 
 import { Moon, Sun } from 'lucide-react'
-// eslint-disable-next-line import/no-extraneous-dependencies
+
 import { useTheme } from 'next-themes'
 
 import { Button } from '@/components/ui/button'

@@ -29,7 +29,7 @@ const eslintConfig = [
 	),
 	eslint.configs.recommended,
 	{
-		ignores: ['!.storybook'],
+		ignores: ['!.storybook', '.next/**', '**/node_modules/**'],
 		rules: {
 			indent: 'error',
 			'import/no-extraneous-dependencies': [

@@ -1,6 +1,5 @@
 'use client'
 
-// eslint-disable-next-line import/no-extraneous-dependencies
 import { ThemeProvider as NextThemesProvider } from 'next-themes'
 import { ComponentProps } from 'react'
 
