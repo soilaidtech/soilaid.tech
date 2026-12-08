@@ -24,7 +24,6 @@ const eslintConfig = [
 		'next/core-web-vitals',
 		'next/typescript',
 		'plugin:storybook/recommended',
-		'airbnb-base',
 		'plugin:react/recommended',
 		'prettier'
 	),
