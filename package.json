@@ -7,8 +7,7 @@
     "build": "npm run lint:eslint && next build",
     "start": "next start",
     "type-check": "tsc --noEmit",
-    "lint": "npm run lint:eslint && npm run lint:next",
-    "lint:next": "next lint",
+    "lint": "npm run lint:eslint",
     "lint:eslint": "eslint --max-warnings=0 \"src/**/*.{js,jsx,ts,tsx}\"",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -91,13 +90,5 @@
     "typescript-eslint": "^8.46.0",
     "webpack": "^5.102.1",
     "wrangler": "^4.42.0"
-  },
-  "eslintConfig": {
-    "extends": [
-      "next/core-web-vitals",
-      "plugin:@typescript-eslint/recommended",
-      "plugin:storybook/recommended",
-      "prettier"
-    ]
   }
 }
