@@ -32,7 +32,6 @@ const eslintConfig = [
 	),
 	eslint.configs.recommended,
 	{
-		ignores: ['!.storybook'],
 		rules: {
 			indent: 'error',
 			'import/no-extraneous-dependencies': [
