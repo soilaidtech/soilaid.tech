@@ -131,6 +131,17 @@ const eslintConfig = [
 			'@typescript-eslint/no-unused-vars': 'error',
 		},
 	},
+	{
+		files: [
+			'**/__tests__/**/*.{js,jsx,ts,tsx}',
+			'**/*.{test,spec}.{js,jsx,ts,tsx}',
+		],
+		languageOptions: {
+			globals: {
+				...globals.jest,
+			},
+		},
+	},
 	eslintPluginPrettierRecommended,
 ]
 
