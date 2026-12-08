@@ -20,6 +20,9 @@ const compat = new FlatCompat({
 })
 
 const eslintConfig = [
+	{
+		ignores: ['.next/**', '**/node_modules/**'],
+	},
 	...compat.extends(
 		'next/core-web-vitals',
 		'next/typescript',
@@ -29,7 +32,7 @@ const eslintConfig = [
 	),
 	eslint.configs.recommended,
 	{
-		ignores: ['!.storybook', '.next/**', '**/node_modules/**'],
+		ignores: ['!.storybook'],
 		rules: {
 			indent: 'error',
 			'import/no-extraneous-dependencies': [
