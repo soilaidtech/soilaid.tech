@@ -9,7 +9,7 @@
     "type-check": "tsc --noEmit",
     "lint": "npm run lint:eslint && npm run lint:next",
     "lint:next": "next lint",
-    "lint:eslint": "eslint --max-warnings=0 --ext .ts,.tsx,.js,.jsx src",
+    "lint:eslint": "eslint --max-warnings=0 \"src/**/*.{js,jsx,ts,tsx}\"",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "storybook": "storybook dev -p 6006",
