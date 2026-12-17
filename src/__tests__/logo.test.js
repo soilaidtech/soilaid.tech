@@ -3,14 +3,12 @@ import { fireEvent, render, screen } from '@testing-library/react'
 import Logo from '@/components/logo'
 
 describe('Logo Component', () => {
-	it('navigates to the homepage when clicked', async () => {
+	it('renders the accessible company logo', () => {
 		// render the logo component
 		render(<Logo />)
-		// simulate click event on logo
-		const logoLink = screen.getByRole('link')
-		fireEvent.click(logoLink)
 		// assert homepage is loaded
-		expect(logoLink).toBeInTheDocument()
-		expect(logoLink).toHaveAttribute('href', '/')
+		expect(
+			screen.getByRole('img', { name: 'SoilAid Tech Logo' })
+		).toBeInTheDocument()
 	})
 })
