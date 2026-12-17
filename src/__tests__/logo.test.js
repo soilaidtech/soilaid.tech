@@ -11,4 +11,11 @@ describe('Logo Component', () => {
 			screen.getByRole('img', { name: 'SoilAid Tech Logo' })
 		).toBeInTheDocument()
 	})
+
+	it('links to the homepage', () => {
+		render(<Logo />)
+		expect(
+			screen.getByRole('link', { name: 'SoilAid Tech Logo' })
+		).toHaveAttribute('href', '/')
+	})
 })
