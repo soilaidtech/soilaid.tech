@@ -40,4 +40,19 @@ describe('Homepage', () => {
 			screen.getByRole('img', { name: 'SoilAid Tech logo' })
 		).toBeInTheDocument()
 	})
+
+	it.each([
+		['Facebook', 'https://www.facebook.com/soilaidtech/'],
+		['X', 'https://x.com/soilaidtech'],
+		['LinkedIn', 'https://ke.linkedin.com/company/soilaidtech'],
+		['Instagram', 'https://www.instagram.com/soilaid.tech/'],
+		['TikTok', 'https://www.tiktok.com/@soilaid.tech'],
+		['Email SoilAid Tech', 'mailto:soilaidtech@gmail.com'],
+	])('provides the correct link for %s', (name, href) => {
+		render(<Home />)
+		expect(screen.getByRole('link', { name: name })).toHaveAttribute(
+			'href',
+			href
+		)
+	})
 })

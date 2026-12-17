@@ -57,7 +57,7 @@ export default function Home() {
 							className="icon"
 						/>
 					</a>
-					<a href="https://x.com/soilaidtech">
+					<a href="https://x.com/soilaidtech" aria-label="X">
 						<Lineicons
 							name={XOutlined}
 							size={40}
