@@ -13,7 +13,6 @@ The SoilAid Technologies website is our digital front door. It showcases our mis
 - TypeScript
 - Tailwind CSS
 - DaisyUI
-- Storybook
 - ESLint
 - Prettier
 - Jest
@@ -56,22 +55,20 @@ Do not commit environment files containing secrets.
 
 ## Development Commands
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Start the development server |
-| `npm run lint` | Run ESLint validation |
-| `npm run lint:eslint` | Run strict ESLint validation |
-| `npm run lint:fix` | Automatically fix supported lint violations |
-| `npm run format` | Format project files using Prettier |
-| `npm run format:check` | Check project formatting |
-| `npm run type-check` | Run TypeScript validation |
-| `npm run test` | Run automated tests |
-| `npm run test:watch` | Run tests in watch mode |
-| `npm run storybook` | Start Storybook |
-| `npm run build-storybook` | Build Storybook |
-| `npm run build` | Validate linting and build the Next.js application |
-| `npm run build:cloudflare` | Build the OpenNext Cloudflare Worker |
-| `npm run preview` | Build and preview the application locally |
+| Command                    | Description                                        |
+| -------------------------- | -------------------------------------------------- |
+| `npm run dev`              | Start the development server                       |
+| `npm run lint`             | Run ESLint validation                              |
+| `npm run lint:eslint`      | Run strict ESLint validation                       |
+| `npm run lint:fix`         | Automatically fix supported lint violations        |
+| `npm run format`           | Format project files using Prettier                |
+| `npm run format:check`     | Check project formatting                           |
+| `npm run type-check`       | Run TypeScript validation                          |
+| `npm run test`             | Run automated tests                                |
+| `npm run test:watch`       | Run tests in watch mode                            |
+| `npm run build`            | Validate linting and build the Next.js application |
+| `npm run build:cloudflare` | Build the OpenNext Cloudflare Worker               |
+| `npm run preview`          | Build and preview the application locally          |
 
 ## Code Quality
 
@@ -79,7 +76,7 @@ The project uses ESLint 9 with a single authoritative flat configuration:
 
 `eslint.config.mjs`
 
-The configuration incorporates Next.js, React, TypeScript, React Hooks, Storybook, accessibility and Prettier rules.
+The configuration incorporates Next.js, React, TypeScript, React Hooks, accessibility and Prettier rules.
 
 Jest globals are scoped to test files.
 
@@ -169,15 +166,15 @@ CI validation does not deploy the application.
 
 ## Branching Strategy
 
-| Branch | Purpose |
-| --- | --- |
-| `main` | Production-ready code |
-| `staging` | Pre-production testing and validation |
-| `develop` | Integration of reviewed development changes |
-| `feature/*` | New functionality |
-| `fix/*` | Bug fixes |
-| `chore/*` | Maintenance and infrastructure improvements |
-| `hotfix/*` | Urgent production fixes |
+| Branch      | Purpose                                     |
+| ----------- | ------------------------------------------- |
+| `main`      | Production-ready code                       |
+| `staging`   | Pre-production testing and validation       |
+| `develop`   | Integration of reviewed development changes |
+| `feature/*` | New functionality                           |
+| `fix/*`     | Bug fixes                                   |
+| `chore/*`   | Maintenance and infrastructure improvements |
+| `hotfix/*`  | Urgent production fixes                     |
 
 Feature, fix and maintenance branches should normally originate from `develop`.
 
