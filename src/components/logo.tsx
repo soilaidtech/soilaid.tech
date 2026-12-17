@@ -1,5 +1,4 @@
 import Image from 'next/image'
-import logo from '@/assets/soilaid-logo-green.svg'
 import Link from 'next/link'
 
 export default function Logo() {
@@ -7,11 +6,11 @@ export default function Logo() {
 		<div className="flex items-center ">
 			<Link href="/" className="flex items-center">
 				<Image
-					src={logo}
+					src="/images/soilaid-logo.svg"
 					priority
 					width={160}
 					height={40}
-					alt="SoilAid Logo"
+					alt="SoilAid Tech Logo"
 				/>
 			</Link>
 		</div>

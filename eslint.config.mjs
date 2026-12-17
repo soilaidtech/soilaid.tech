@@ -4,13 +4,8 @@ import { FlatCompat } from '@eslint/eslintrc'
 import eslintPluginPrettierRecommended from 'eslint-plugin-prettier/recommended'
 import reactPlugin from 'eslint-plugin-react'
 import reactHooks from 'eslint-plugin-react-hooks'
-// import jsxA11y from 'eslint-plugin-jsx-a11y';
 import globals from 'globals'
-
-// @ts-check
-
 import eslint from '@eslint/js'
-// import tseslint from 'typescript-eslint';
 
 const filename = fileURLToPath(import.meta.url)
 const baseDirname = dirname(filename)
@@ -20,17 +15,17 @@ const compat = new FlatCompat({
 })
 
 const eslintConfig = [
+	{
+		ignores: ['.next/**', '**/node_modules/**'],
+	},
 	...compat.extends(
 		'next/core-web-vitals',
 		'next/typescript',
-		'plugin:storybook/recommended',
-		'airbnb-base',
 		'plugin:react/recommended',
 		'prettier'
 	),
 	eslint.configs.recommended,
 	{
-		ignores: ['!.storybook'],
 		rules: {
 			indent: 'error',
 			'import/no-extraneous-dependencies': [
@@ -112,17 +107,24 @@ const eslintConfig = [
 			'react-hooks/exhaustive-deps': 'warn',
 		},
 	},
-	// {
-	//   files: ['**/*.{js,mjs,cjs,jsx,mjsx,ts,tsx,mtsx}'],
-	//   ...jsxA11y.flatConfigs.recommended,
-	//   languageOptions: {
-	//     ...jsxA11y.flatConfigs.recommended.languageOptions,
-	//     globals: {
-	//       ...globals.serviceworker,
-	//       ...globals.browser,
-	//     },
-	//   },
-	// },
+	{
+		files: ['**/*.{ts,tsx,mts,cts}'],
+		rules: {
+			'no-unused-vars': 'off',
+			'@typescript-eslint/no-unused-vars': 'error',
+		},
+	},
+	{
+		files: [
+			'**/__tests__/**/*.{js,jsx,ts,tsx}',
+			'**/*.{test,spec}.{js,jsx,ts,tsx}',
+		],
+		languageOptions: {
+			globals: {
+				...globals.jest,
+			},
+		},
+	},
 	eslintPluginPrettierRecommended,
 ]
 

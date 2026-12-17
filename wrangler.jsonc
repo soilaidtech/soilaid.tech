@@ -1,16 +1,9 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "soilaid-tech",
 	"main": ".open-next/worker.js",
-	"name": "soilaid-tech-site",
 	"compatibility_date": "2024-12-30",
-	"compatibility_flags": [
-		// Enable Node.js API
-		// see https://developers.cloudflare.com/workers/configuration/compatibility-flags/#nodejs-compatibility-flag
-		"nodejs_compat",
-		// Allow to fetch URLs in your app
-		// see https://developers.cloudflare.com/workers/configuration/compatibility-flags/#global-fetch-strictly-public
-		"global_fetch_strictly_public",
-	],
+	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
 	"assets": {
 		"directory": ".open-next/assets",
 		"binding": "ASSETS",
@@ -18,15 +11,18 @@
 	"services": [
 		{
 			"binding": "WORKER_SELF_REFERENCE",
-			// The service should match the "name" of your worker
-			"service": "my-app",
+			"service": "soilaid-tech",
 		},
 	],
-	"r2_buckets": [
-		// Create a R2 binding with the binding name "NEXT_INC_CACHE_R2_BUCKET"
-		// {
-		//   "binding": "NEXT_INC_CACHE_R2_BUCKET",
-		//   "bucket_name": "<BUCKET_NAME>",
-		// },
-	],
+	"env": {
+		"staging": {
+			"name": "soilaid-tech-staging",
+			"services": [
+				{
+					"binding": "WORKER_SELF_REFERENCE",
+					"service": "soilaid-tech-staging",
+				},
+			],
+		},
+	},
 }
