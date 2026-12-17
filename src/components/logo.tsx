@@ -10,7 +10,7 @@ export default function Logo() {
 					priority
 					width={160}
 					height={40}
-					alt="SoilAid Logo"
+					alt="SoilAid Tech Logo"
 				/>
 			</Link>
 		</div>
