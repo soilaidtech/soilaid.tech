@@ -34,6 +34,8 @@ Clone the repository and install dependencies:
 ```bash
 git clone https://github.com/soilaidtech/soilaid.tech.git
 cd soilaid.tech
+nvm install
+nvm use
 npm ci
 ```
 
