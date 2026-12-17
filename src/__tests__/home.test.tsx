@@ -33,4 +33,11 @@ describe('Homepage', () => {
 			})
 		).toBeInTheDocument()
 	})
+
+	it('renders the company logo', () => {
+		render(<Home />)
+		expect(
+			screen.getByRole('img', { name: 'SoilAid Tech logo' })
+		).toBeInTheDocument()
+	})
 })
