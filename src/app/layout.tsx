@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-// eslint-disable-next-line camelcase
+
 import localFont from 'next/font/local'
 import '@/styles/globals.css'
 import React from 'react'
@@ -22,8 +22,9 @@ const avenirLT = localFont({
 })
 
 export const metadata: Metadata = {
-	title: 'SoilAid',
-	description: '',
+	title: 'SoilAid Technologies',
+	description:
+		'Designing clean cities, productive farms and dignified livelihoods',
 }
 
 export default function RootLayout({

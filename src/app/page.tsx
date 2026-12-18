@@ -48,6 +48,7 @@ export default function Home() {
 						href="https://www.facebook.com/soilaidtech/"
 						target="_blank"
 						rel="noreferrer"
+						aria-label="Facebook"
 					>
 						<Lineicons
 							name={FacebookOutlined}
@@ -56,7 +57,7 @@ export default function Home() {
 							className="icon"
 						/>
 					</a>
-					<a href="https://x.com/soilaidtech">
+					<a href="https://x.com/soilaidtech" aria-label="X">
 						<Lineicons
 							name={XOutlined}
 							size={40}
@@ -64,7 +65,10 @@ export default function Home() {
 							className="icon"
 						/>
 					</a>
-					<a href="https://ke.linkedin.com/company/soilaidtech">
+					<a
+						href="https://ke.linkedin.com/company/soilaidtech"
+						aria-label="LinkedIn"
+					>
 						<Lineicons
 							name={LinkedinOutlined}
 							size={40}
@@ -73,7 +77,10 @@ export default function Home() {
 						/>
 					</a>
 
-					<a href="https://www.instagram.com/soilaid.tech/">
+					<a
+						href="https://www.instagram.com/soilaid.tech/"
+						aria-label="Instagram"
+					>
 						<Lineicons
 							name={InstagramOutlined}
 							size={40}
@@ -81,7 +88,10 @@ export default function Home() {
 							className="icon"
 						/>
 					</a>
-					<a href="https://www.tiktok.com/@soilaid.tech">
+					<a
+						href="https://www.tiktok.com/@soilaid.tech"
+						aria-label="TikTok"
+					>
 						<Lineicons
 							name={TiktokOutlined}
 							size={40}
@@ -89,7 +99,10 @@ export default function Home() {
 							className="icon"
 						/>
 					</a>
-					<a href="mailto:soilaidtech@gmail.com">
+					<a
+						href="mailto:soilaidtech@gmail.com"
+						aria-label="Email SoilAid Tech"
+					>
 						<Lineicons
 							name={Envelope1Outlined}
 							size={40}

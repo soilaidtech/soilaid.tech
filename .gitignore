@@ -42,5 +42,5 @@ next-env.d.ts
 
 .idea
 
-*storybook.log
 .open-next
+.wrangler/
