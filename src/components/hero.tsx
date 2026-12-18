@@ -13,6 +13,7 @@ export default function HeroComponent() {
 		<section
 			className="relative isolate overflow-hidden bg-[var(--surface-bg)] xl:w-full xl:min-w-0"
 			id="hero-section"
+			aria-labelledby="hero-headline"
 		>
 			<div
 				className="mx-auto max-w-[var(--max-width)] px-4 sm:px-6 xl:max-w-[1440px] xl:px-0"
@@ -127,6 +128,7 @@ export default function HeroComponent() {
 			<div
 				className="pointer-events-none relative flex justify-center pb-6 xl:absolute xl:inset-x-0 xl:bottom-2 xl:pb-0"
 				id="hero-scroll-indicator"
+				aria-hidden="true"
 			>
 				<div
 					className="flex size-[72px] items-center justify-center rounded-full border-[1.5px] border-[var(--brand-dark-green)]"

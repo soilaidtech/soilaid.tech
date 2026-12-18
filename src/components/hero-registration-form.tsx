@@ -10,14 +10,14 @@ export default function HeroRegistrationForm() {
 			>
 				<label
 					htmlFor="hero-email"
-					className="text-sm text-[var(--ink)] opacity-70"
+					className="text-sm text-[var(--brand-black)]"
 					id="hero-registration-label"
 				>
 					Register using email address
 				</label>
 
 				<input
-					className="w-full rounded-md bg-transparent py-2 text-xl font-semibold focus-visible:outline-2 focus-visible:outline-[var(--brand-dark-green)] placeholder:text-[var(--brand-black)]"
+					className="w-full rounded-md bg-transparent py-2 text-xl font-semibold focus-visible:outline-2 focus-visible:outline-[var(--brand-dark-green)] placeholder:text-[var(--ink)] "
 					id="hero-email"
 					name="email"
 					type="email"
@@ -27,7 +27,10 @@ export default function HeroRegistrationForm() {
 			</div>
 			<button
 				type="button"
-				className="shrink-0 w-full md:w-auto rounded-tl-[40px] rounded-tr-[24px] rounded-br-[40px] rounded-bl-[24px] bg-[var(--brand-light-green)] px-8 py-4 font-semibold text-[var(--brand-dark-green)]"
+				className="shrink-0 w-full md:w-auto rounded-tl-[40px] rounded-tr-[24px] rounded-br-[40px] rounded-bl-[24px] bg-[var(--brand-light-green)] px-8 py-4 font-semibold text-[var(--brand-dark-green)] focus-visible:outline
+                focus-visible:outline-2
+                focus-visible:outline-offset-2
+                focus-visible:outline-[var(--brand-dark-green)]"
 				id="hero-registration-button"
 			>
 				Get Started Today
