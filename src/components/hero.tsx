@@ -42,7 +42,7 @@ export default function HeroComponent() {
 					</div>
 
 					<div className="xl:contents">
-						<h1 className="text-center font-black leading-tight text-[var(--text-primary)] [font-family:'DM_Sans',Helvetica,sans-serif] text-[clamp(2.2rem,4vw+1rem,4.2rem)] xl:absolute xl:left-[30.49%] xl:top-[5.30%] xl:h-[25.06%] xl:w-[54.72%] xl:z-10">
+						<h1 className="text-center font-black leading-tight text-[var(--text-primary)] [font-family:'DM_Sans',Helvetica,sans-serif] text-[clamp(2.2rem,4vw+1rem,4.2rem)] xl:absolute xl:left-[30.49%] xl:top-[5.30%] xl:pt-8 xl:h-[25.06%] xl:w-[54.72%] xl:z-10">
 							Sustainable Waste
 							<br className="hidden sm:block" />
 							Solutions for a
