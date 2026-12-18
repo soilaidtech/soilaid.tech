@@ -59,7 +59,7 @@ export default function HeroComponent() {
 							className="mx-auto mt-4 opacity-80 xl:absolute xl:left-[52.5%] xl:top-[37.23%] xl:mt-0 xl:mx-0 xl:w-[17.66%] xl:h-auto xl:z-[5]"
 						/>
 
-						<p className="mx-auto mt-6 max-w-[60ch] text-center text-base sm:text-lg text-[var(--ink)] xl:absolute xl:left-[4%] xl:top-[65.5%] xl:m-0 xl:w-[28%] xl:max-w-none xl:text-left">
+						<p className="mx-auto mt-6 max-w-[60ch] text-center text-base sm:text-lg text-[var(--ink)] xl:absolute xl:left-[4%] xl:top-[80%] xl:m-0 xl:w-[58%] xl:max-w-none xl:text-left">
 							SoilAid Technologies, founded in 2023 in Kirinyaga
 							County, integrates waste and farm management
 							technologies to improve soil health, reduce waste,
