@@ -9,11 +9,11 @@ import group9Image from '../../public/assets/images/group-9.svg'
 
 export default function HeroComponent() {
 	return (
-		<section className="relative overflow-hidden bg-[var(--surface-bg)]">
-			<div className="mx-auto max-w-[var(--max-width)] px-4 sm:px-6 lg:px-8">
-				<div className="grid items-center gap-8 py-12 sm:py-16 lg:grid-cols-12">
-					<div className="relative mx-auto lg:mx-0 lg:col-span-4">
-						<div className="relative h-[500px] w-[500px] sm:h-[500px] sm:w-[500px] lg:h-[500px] lg:w-[500px] overflow-hidden rounded-full">
+		<section className="relative isolate overflow-hidden bg-[var(--surface-bg)] xl:w-full xl:min-w-0">
+			<div className="mx-auto max-w-[var(--max-width)] px-4 sm:px-6 xl:max-w-[1440px] xl:px-0">
+				<div className="grid items-center gap-8 py-12 sm:py-16 xl:relative xl:block xl:aspect-[1440/830] xl:py-0">
+					<div className="relative mx-auto xl:absolute xl:left-0 xl:top-0 xl:mx-0 xl:w-[39%]">
+						<div className="relative h-[500px] w-[500px] overflow-hidden rounded-[20px] xl:aspect-square xl:h-auto xl:w-full">
 							<Image
 								src={bannerImage1}
 								alt="waste collection truck"
@@ -29,24 +29,24 @@ export default function HeroComponent() {
 							alt=""
 							width={120}
 							height={120}
-							className="pointer-events-none absolute -bottom-10 -left-8 -z-10 opacity-70"
+							className="pointer-events-none absolute -bottom-10 -left-8 -z-10 opacity-70 xl:top-[87%] xl:bottom-auto xl:left-[6.5%] xl:w-[23%] xl:h-auto"
 						/>
 						<Image
 							src={bigCircularLinesImage}
 							alt=""
 							width={700}
 							height={700}
-							className="pointer-events-none absolute -left-24 -top-20 -z-10 opacity-80"
+							className="pointer-events-none absolute -left-24 -top-20 -z-10 opacity-80 xl:left-[-58%] xl:top-[-71.5%] xl:w-[187%] xl:max-w-none xl:h-auto"
 						/>
 					</div>
 
-					<div className="lg:col-span-5">
-						<h1 className="text-center font-black leading-tight text-[var(--text-primary)] [font-family:'DM_Sans',Helvetica,sans-serif] text-[clamp(2.2rem,4vw+1rem,4.2rem)]">
+					<div className="xl:contents">
+						<h1 className="text-center font-black leading-tight text-[var(--text-primary)] [font-family:'DM_Sans',Helvetica,sans-serif] text-[clamp(2.2rem,4vw+1rem,4.2rem)] xl:absolute xl:left-[30.49%] xl:top-[5.30%] xl:h-[25.06%] xl:w-[54.72%] xl:z-10">
 							Sustainable Waste
 							<br className="hidden sm:block" />
 							Solutions for a
 							<br className="hidden sm:block" />
-							<span className="mt-2 inline-block rounded-lg bg-[var(--brand-dark-green)] px-4 py-2 text-[clamp(1.6rem,2.2vw+1rem,3rem)] font-extrabold text-[var(--brand-light-green)] shadow-md">
+							<span className="mt-2 inline-block rounded-lg bg-[var(--brand-dark-green)] px-4 py-2 text-[clamp(1.6rem,2.2vw+1rem,3rem)] font-extrabold text-[var(--brand-light-green)] shadow-md xl:absolute xl:left-[9.77%] xl:top-[104.33%] xl:h-[58.17%] xl:w-[85.15%] xl:mt-0 xl:flex xl:items-center xl:justify-center">
 								Greener Future
 							</span>
 						</h1>
@@ -56,18 +56,18 @@ export default function HeroComponent() {
 							alt=""
 							width={230}
 							height={150}
-							className="mx-auto mt-4 opacity-80"
+							className="mx-auto mt-4 opacity-80 xl:absolute xl:left-[52.5%] xl:top-[37.23%] xl:mt-0 xl:mx-0 xl:w-[17.66%] xl:h-auto xl:z-[5]"
 						/>
 
-						<p className="mx-auto mt-6 max-w-[60ch] text-center text-base sm:text-lg text-[var(--ink)]">
+						<p className="mx-auto mt-6 max-w-[60ch] text-center text-base sm:text-lg text-[var(--ink)] xl:absolute xl:left-[4%] xl:top-[65.5%] xl:m-0 xl:w-[28%] xl:max-w-none xl:text-left">
 							SoilAid Technologies, founded in 2023 in Kirinyaga
 							County, integrates waste and farm management
 							technologies to improve soil health, reduce waste,
 							and foster environmental sustainability in Kenya.
 						</p>
 					</div>
-					<div className="relative mx-auto lg:mx-0 lg:col-span-3">
-						<div className="relative h-[260px] w-[260px] sm:h-[320px] sm:w-[320px] lg:h-[380px] lg:w-[380px] overflow-hidden rounded-full shadow">
+					<div className="relative mx-auto xl:absolute xl:right-0 xl:top-[31.45%] xl:mx-0 xl:w-[31.60%]">
+						<div className="relative h-[260px] w-[260px] sm:h-[320px] sm:w-[320px] rounded-t-none rounded-b-full overflow-hidden xl:aspect-square xl:h-auto xl:w-full">
 							<Image
 								src={bannerImage2}
 								alt="hands planting a tree"
@@ -82,13 +82,13 @@ export default function HeroComponent() {
 							alt=""
 							width={220}
 							height={220}
-							className="pointer-events-none absolute -right-10 -top-6 -z-10 opacity-70"
+							className="pointer-events-none absolute -right-10 -top-6 -z-10 opacity-70 xl:right-0 xl:top-[-46%] xl:w-[31.5%] xl:h-auto"
 						/>
 					</div>
 				</div>
 			</div>
 
-			<div className="pointer-events-none absolute inset-x-0 -bottom-6 flex justify-center">
+			<div className="pointer-events-none absolute inset-x-0 -bottom-6 flex justify-center xl:top-[91.08%] xl:bottom-auto">
 				<CircleArrowDown className="h-12 w-12 opacity-80 text-[var(--brand-dark-green)]" />
 			</div>
 		</section>
