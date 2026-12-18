@@ -20,7 +20,7 @@ export default function HeroRegistrationForm() {
 			</div>
 			<button
 				type="button"
-				className="shrink-0 rounded-full bg-[var(--brand-light-green)] px-8 py-4 font-semibold text-[var(--brand-dark-green)]"
+				className="shrink-0 rounded-tl-[40px] rounded-tr-[24px] rounded-br-[40px] rounded-bl-[24px] bg-[var(--brand-light-green)] px-8 py-4 font-semibold text-[var(--brand-dark-green)]"
 			>
 				Get Started Today
 			</button>
