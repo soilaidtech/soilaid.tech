@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { CircleArrowDown } from 'lucide-react'
+import { ArrowDown } from 'lucide-react'
 import bannerImage1 from '../../public/assets/images/banner-image-1.png'
 import bannerImage2 from '../../public/assets/images/banner-image-2.jpg'
 import dotOrnamentImage from '../../public/assets/images/dot-ornament.svg'
@@ -90,9 +90,15 @@ export default function HeroComponent() {
 					</div>
 				</div>
 			</div>
-
-			<div className="pointer-events-none absolute inset-x-0 -bottom-6 flex justify-center xl:top-[91.08%] xl:bottom-auto">
-				<CircleArrowDown className="h-12 w-12 opacity-80 text-[var(--brand-dark-green)]" />
+			<div className="pointer-events-none absolute inset-x-0 bottom-2 flex justify-center">
+				<div className="flex size-[72px] items-center justify-center rounded-full border-[1.5px] border-[var(--brand-dark-green)] xl:top-auto xl:bottom-2">
+					<ArrowDown
+						size={42}
+						strokeWidth={1.25}
+						className="text-[var(--brand-dark-green)]"
+						aria-hidden="true"
+					/>
+				</div>
 			</div>
 		</section>
 	)
