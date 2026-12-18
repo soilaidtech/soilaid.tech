@@ -8,12 +8,15 @@
 	--brand-black: #1f201d;
 	--brand-green: #666833;
 	--brand-brown: #413012;
+	--brand-dark-green: #052e26;
+	--brand-light-green: #bde162;
 
 	/* ─── Neutrals & text ─── */
 	--text-primary: var(--brand-black);
 	--text-on-dark: #ffffff;
 	--surface-bg: #ffffff;
 	--surface-muted: #f5f5f5;
+	--ink: #606060;
 
 	/* ─── States / Variants ─── */
 	--brand-green-600: #5a5c2e;
