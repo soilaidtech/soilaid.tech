@@ -6,6 +6,7 @@ import dotOrnamentImage from '../../public/assets/images/dot-ornament.svg'
 import spiralArrowImage from '../../public/assets/images/group-8.svg'
 import bigCircularLinesImage from '../../public/assets/images/big_circular_lines.svg'
 import group9Image from '../../public/assets/images/group-9.svg'
+import HeroRegistrationForm from './hero-registration-form'
 
 export default function HeroComponent() {
 	return (
@@ -58,6 +59,8 @@ export default function HeroComponent() {
 							height={150}
 							className="mx-auto mt-4 opacity-80 xl:absolute xl:left-[52.5%] xl:top-[37.23%] xl:mt-0 xl:mx-0 xl:w-[17.66%] xl:h-auto xl:z-[5]"
 						/>
+
+						<HeroRegistrationForm />
 
 						<p className="mx-auto mt-6 max-w-[60ch] text-center text-base sm:text-lg text-[var(--ink)] xl:absolute xl:left-[4%] xl:top-[80%] xl:m-0 xl:w-[58%] xl:max-w-none xl:text-left">
 							SoilAid Technologies, founded in 2023 in Kirinyaga
