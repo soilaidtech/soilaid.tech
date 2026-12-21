@@ -1,3 +1,8 @@
+import OfferingsCard from '@/components/offerings-card'
+import { offerings } from '@/data/offerings'
+
+const products = offerings.filter((offering) => offering.type === 'products')
+
 export default function OurOfferingsComponent() {
 	return (
 		<section
@@ -49,6 +54,11 @@ export default function OurOfferingsComponent() {
 					>
 						Technology
 					</button>
+				</div>
+				<div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+					{products.map((offering) => (
+						<OfferingsCard key={offering.id} offering={offering} />
+					))}
 				</div>
 			</div>
 		</section>
