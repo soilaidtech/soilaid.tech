@@ -3,7 +3,7 @@ import OurOfferingsCatalogue from './our-offerings-catalogue'
 export default function OurOfferingsComponent() {
 	return (
 		<section
-			className="bg-[var(--surface-bg)] pt-16 sm:pt-24 xl:pt-40 px-16"
+			className="bg-[var(--surface-bg)] pt-16 sm:pt-24 xl:pt-40"
 			id="our-offerings-section"
 			aria-labelledby="our-offerings-headline"
 		>
@@ -30,8 +30,7 @@ export default function OurOfferingsComponent() {
 					management services and technology solutions.
 				</p>
 			</div>
-
-			<div className="mx-auto max-w-[var(--max-width)] px-4 sm:px-6 xl:max-w-[1440px] xl:px-0 pt-12">
+			<div className="pt-8 sm:pt-12">
 				<OurOfferingsCatalogue />
 			</div>
 		</section>

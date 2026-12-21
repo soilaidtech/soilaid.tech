@@ -7,7 +7,7 @@ interface OfferingsCardProps {
 
 export default function OfferingsCard({ offering }: OfferingsCardProps) {
 	return (
-		<article className="flex flex-col py-4">
+		<article className="flex min-w-0 flex-col">
 			<div className="relative aspect-[430/532] overflow-hidden rounded-[20px]">
 				{offering.imageSrc && (
 					<Image
@@ -19,10 +19,10 @@ export default function OfferingsCard({ offering }: OfferingsCardProps) {
 					/>
 				)}
 			</div>
-			<h3 className="mt-6 text-2xl font-semibold text-[var(--brand-black)]">
+			<h3 className="mt-4 text-xl font-semibold text-[var(--brand-black)] sm:mt-6 sm:text-2xl">
 				{offering.name}
 			</h3>
-			<p className="mt-3 text-base text-[var(--ink)]">
+			<p className="mt-2 text-base text-[var(--ink)] sm:mt-3">
 				{offering.description}
 			</p>
 		</article>
