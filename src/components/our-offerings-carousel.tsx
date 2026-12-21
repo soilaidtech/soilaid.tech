@@ -4,9 +4,10 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import type { MouseEvent } from 'react'
 import OfferingsCard from './offerings-card'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
+import type { Offering } from '@/data/offerings'
 
 interface OfferingsCarouselProps {
-	offerings: readonly Offerings[]
+	offerings: readonly Offering[]
 }
 
 export default function OurOfferingsCarousel({
@@ -60,7 +61,7 @@ export default function OurOfferingsCarousel({
 		<div className="relative mt-6">
 			<div
 				ref={trackRef}
-				id="offering-scroll-track"
+				id="offerings-scroll-track"
 				role="region"
 				aria-label="Scrollable Offerings"
 				tabIndex={0}
@@ -69,14 +70,14 @@ export default function OurOfferingsCarousel({
 			>
 				{offerings.map((offering) => (
 					<div key={offering.id} className="min-w-0 snap-start">
-						<OfferingsCard key={offering.id} offering={offering} />
+						<OfferingsCard offering={offering} />
 					</div>
 				))}
 			</div>
 
 			{(canScrollLeft || canScrollRight) && (
 				<div className="pointer-events-none absolute inset-x-0 top-0 grid grid-cols-1 gap-x-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-8">
-					<div className="relative col-start-1 row-start-1 aspect-[230/230]">
+					<div className="relative col-start-1 row-start-1 aspect-square">
 						<button
 							type="button"
 							value="previous"
@@ -89,7 +90,7 @@ export default function OurOfferingsCarousel({
 							<ChevronLeft aria-hidden="true" size={24} />
 						</button>
 					</div>
-					<div className="relative col-start-1 row-start-1 aspect-[230/230] sm:col-start-2 lg:col-start-3">
+					<div className="relative col-start-1 row-start-1 aspect-square sm:col-start-2 lg:col-start-3">
 						<button
 							type="button"
 							value="next"
