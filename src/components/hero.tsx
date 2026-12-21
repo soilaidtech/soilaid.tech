@@ -125,26 +125,23 @@ export default function HeroComponent() {
 				</div>
 			</div>
 			<div
-				className="relative flex justify-center pb-6 xl:absolute xl:inset-x-0 xl:bottom-2 xl:pb-0"
+				className="relative flex justify-center pb-4 xl:absolute xl:inset-x-0 xl:bottom-2 xl:pb-0"
 				id="hero-scroll-indicator"
 			>
-				<div
-					className="flex size-[72px] items-center justify-center rounded-full border-[1.5px] border-[var(--brand-dark-green)]"
+				<a
+					href="#our-offerings-section"
+					aria-label="Explore our offerings"
 					id="hero-scroll-circle"
+					className="flex size-[72px] items-center justify-center rounded-full border-[1.5px] border-[var(--brand-dark-green)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
 				>
-					<a
-						href="#our-offerings-section"
-						aria-label="Explore our offerings"
-					>
-						<ArrowDown
-							size={42}
-							strokeWidth={1.25}
-							className="text-[var(--brand-dark-green)]"
-							aria-hidden="true"
-							id="hero-scroll-arrow"
-						/>
-					</a>
-				</div>
+					<ArrowDown
+						size={42}
+						strokeWidth={1.25}
+						className="text-[var(--brand-dark-green)]"
+						aria-hidden="true"
+						id="hero-scroll-arrow"
+					/>
+				</a>
 			</div>
 		</section>
 	)
