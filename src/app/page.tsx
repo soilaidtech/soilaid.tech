@@ -1,11 +1,11 @@
 import HeroComponent from '@/components/hero'
-import OurProductsComponent from '@/components/our-products'
+import OurOfferingsComponent from '@/components/our-offerings'
 
 export default function Home() {
 	return (
 		<main>
 			<HeroComponent />
-			<OurProductsComponent />
+			<OurOfferingsComponent />
 		</main>
 	)
 }
