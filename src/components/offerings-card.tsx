@@ -8,7 +8,7 @@ interface OfferingsCardProps {
 export default function OfferingsCard({ offering }: OfferingsCardProps) {
 	return (
 		<article className="flex min-w-0 flex-col">
-			<div className="relative aspect-[430/532] overflow-hidden rounded-[20px]">
+			<div className="relative aspect-[230/230] overflow-hidden rounded-[20px]">
 				{offering.imageSrc && (
 					<Image
 						src={offering.imageSrc}
