@@ -1,9 +1,10 @@
 'use client'
 
-import { offerings, OfferingType } from '@/data/offerings'
+import { offerings } from '@/data/offerings'
+import type { OfferingType } from '@/data/offerings'
 import { useCallback, useState } from 'react'
 import type { MouseEvent } from 'react'
-import OfferingsCard from './offerings-card'
+import OurOfferingsCarousel from './our-offerings-carousel'
 
 const categories: readonly {
 	value: OfferingType
@@ -58,19 +59,16 @@ export default function OurOfferingsCatalogue() {
 					</button>
 				))}
 			</div>
-			<div>
-				{selectedType === 'technology' && (
-					<p className="mt-6 text-[var(--ink)]">
-						SafiTech — our technology ecosystem for waste management
-						and circular manufacturing.
-					</p>
-				)}
-				<div className="mt-6 grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-8">
-					{filteredOfferings.map((offering) => (
-						<OfferingsCard key={offering.id} offering={offering} />
-					))}
-				</div>
-			</div>
+			{selectedType === 'technology' && (
+				<p className="mt-6 text-[var(--ink)]">
+					SafiTech — our technology ecosystem for waste management and
+					circular manufacturing.
+				</p>
+			)}
+			<OurOfferingsCarousel
+				key={selectedType}
+				offerings={filteredOfferings}
+			/>
 		</div>
 	)
 }
