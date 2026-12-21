@@ -59,12 +59,6 @@ export default function OurOfferingsCatalogue() {
 					</button>
 				))}
 			</div>
-			{selectedType === 'technology' && (
-				<p className="mt-6 text-[var(--ink)]">
-					SafiTech — our technology ecosystem for waste management and
-					circular manufacturing.
-				</p>
-			)}
 			<OurOfferingsCarousel
 				key={selectedType}
 				offerings={filteredOfferings}
