@@ -37,22 +37,22 @@ export const offerings: readonly Offering[] = [
 		imageAlt: 'Live black soldier fly larvae',
 	},
 	{
-		id: 'organic-waste-collection',
-		name: 'Organic Waste Collection',
+		id: 'waste-collection',
+		name: 'Waste Collection',
 		description:
 			'Collection and transportation of organic waste for sustainable processing.',
 		type: 'services',
 		imageSrc: '/assets/images/our-services/placeholder-image.webp',
-		imageAlt: 'Organic waste collection service',
+		imageAlt: 'Waste collection service',
 	},
 	{
-		id: 'organic-waste-processing',
-		name: 'Organic Waste Processing',
+		id: 'waste-processing',
+		name: 'Waste Processing',
 		description:
 			'Processing and recovery of organic and inorganic waste to create valuable resources and support a circular economy.',
 		type: 'services',
 		imageSrc: '/assets/images/our-services/placeholder-image.webp',
-		imageAlt: 'Organic waste processing service',
+		imageAlt: 'Waste processing service',
 	},
 	{
 		id: 'community-development-and-training',
