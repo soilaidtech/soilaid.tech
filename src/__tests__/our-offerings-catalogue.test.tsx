@@ -1,11 +1,5 @@
 import OurOfferingsCatalogue from '@/components/our-offerings-catalogue'
-import {
-	within,
-	screen,
-	render,
-	fireEvent,
-	getByRole,
-} from '@testing-library/react'
+import { within, screen, render, fireEvent } from '@testing-library/react'
 
 function getDisplayedOfferings() {
 	const catalogue = screen.getByRole('region', {
