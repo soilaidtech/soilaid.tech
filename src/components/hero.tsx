@@ -41,7 +41,6 @@ export default function HeroComponent() {
 							/>
 						</div>
 
-						{/* ornaments behind */}
 						<Image
 							src={dotOrnamentImage}
 							alt=""
@@ -126,13 +125,14 @@ export default function HeroComponent() {
 				</div>
 			</div>
 			<div
-				className="pointer-events-none relative flex justify-center pb-6 xl:absolute xl:inset-x-0 xl:bottom-2 xl:pb-0"
+				className="relative flex justify-center pb-4 xl:absolute xl:inset-x-0 xl:bottom-2 xl:pb-0"
 				id="hero-scroll-indicator"
-				aria-hidden="true"
 			>
-				<div
-					className="flex size-[72px] items-center justify-center rounded-full border-[1.5px] border-[var(--brand-dark-green)]"
+				<a
+					href="#our-offerings-section"
+					aria-label="Explore our offerings"
 					id="hero-scroll-circle"
+					className="flex size-[72px] items-center justify-center rounded-full border-[1.5px] border-[var(--brand-dark-green)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
 				>
 					<ArrowDown
 						size={42}
@@ -141,7 +141,7 @@ export default function HeroComponent() {
 						aria-hidden="true"
 						id="hero-scroll-arrow"
 					/>
-				</div>
+				</a>
 			</div>
 		</section>
 	)
