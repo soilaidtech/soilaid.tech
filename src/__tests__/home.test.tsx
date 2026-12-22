@@ -12,4 +12,18 @@ describe('Homepage', () => {
 			})
 		).toBeInTheDocument()
 	})
+
+	it('provides navigation from the hero to the offerings section', () => {
+		render(<Home />)
+
+		expect(
+			screen.getByRole('link', {
+				name: 'Explore our offerings',
+			})
+		).toHaveAttribute('href', '#our-offerings-section')
+
+		expect(
+			screen.getByRole('region', { name: 'Our Offerings' })
+		).toHaveAttribute('id', 'our-offerings-section')
+	})
 })
