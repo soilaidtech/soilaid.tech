@@ -9,7 +9,7 @@
     "dev": "next dev",
     "build": "npm run lint:eslint && next build",
     "start": "next start",
-    "type-check": "tsc --noEmit",
+    "type-check": "next typegen && tsc --noEmit",
     "lint": "npm run lint:eslint",
     "lint:eslint": "eslint --max-warnings=0 \"src/**/*.{js,jsx,ts,tsx}\"",
     "lint:fix": "eslint --fix \"src/**/*.{js,jsx,ts,tsx}\"",
