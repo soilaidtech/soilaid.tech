@@ -1,10 +1,9 @@
 import Image from 'next/image'
-// import { ArrowUp } from 'lucide-react'
 
 export default function AboutUsComponent() {
 	return (
 		<section
-			id=""
+			id="about-us-section"
 			aria-labelledby="about-us-headline"
 			className="bg-[var-(--surface-bg)] pt-16 sm:pt-24 xl:pt-40"
 		>
@@ -12,18 +11,20 @@ export default function AboutUsComponent() {
 				<div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-12">
 					<div className="relative">
 						<Image
-							src="/assets/images/placeholder-image.webp"
-							height={400}
-							width={400}
-							alt="one hand planting tree"
+							src="/assets/images/about-us.svg"
+							height={650}
+							width={650}
+							alt="A hand planting a tree in fertile soil"
+							className="aspect-square w-full rounded-[20px] max-w-[650px] object-cover"
+							sizes="(min-width: 1024px) 50vw, 100vw)"
 						/>
 					</div>
-					<div>
-						<p>About Us</p>
+					<div id="">
+						<p id="">About Us</p>
 						<h2 id="about-us-headline">
 							Transforming Waste into Thriving Farms
 						</h2>
-						<p>
+						<p id="">
 							SoilAid Technologies is a sustainability company
 							based in Kirinyaga County, established in 2023.
 						</p>
