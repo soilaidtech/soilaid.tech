@@ -1,11 +1,18 @@
 import Image from 'next/image'
+import { CircleCheck } from 'lucide-react'
+
+const benefits = [
+	'Reduce waste through technology',
+	'Improve soil health',
+	'Promote livestock health',
+]
 
 export default function AboutUsComponent() {
 	return (
 		<section
 			id="about-us-section"
 			aria-labelledby="about-us-headline"
-			className="bg-[var-(--surface-bg)] pt-16 sm:pt-24 xl:pt-40"
+			className="bg-[var(--surface-bg)] pt-16 sm:pt-24 xl:pt-40"
 		>
 			<div className="mx-auto w-full max-w-[1440px] px-4 sm:px-6 lg:px-8 xl:px-12">
 				<div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-12">
@@ -16,26 +23,47 @@ export default function AboutUsComponent() {
 							width={650}
 							alt="A hand planting a tree in fertile soil"
 							className="aspect-square w-full rounded-[20px] max-w-[650px] object-cover"
-							sizes="(min-width: 1024px) 50vw, 100vw)"
+							sizes="(min-width: 1024px) 50vw, 100vw"
 						/>
 					</div>
-					<div id="">
-						<p id="">About Us</p>
-						<h2 id="about-us-headline">
+					<div id="" className="flex flex-col items-start gap-6">
+						<p
+							id=""
+							className="w-fit rounded-full bg-[var(--brand-light-green)] px-6 py-2 font-semibold text-[var(--brand-black)]"
+						>
+							About Us
+						</p>
+						<h2
+							id="about-us-headline"
+							className="text-2xl font-bold leading-tight text-[var(--brand-dark-green)] sm:text-3xl lg:text-[42px]"
+						>
 							Transforming Waste into Thriving Farms
 						</h2>
-						<p id="">
+						<p
+							id=""
+							className="text-base leading-relaxed text-[var(--ink)] sm:text-lg"
+						>
 							SoilAid Technologies is a sustainability company
 							based in Kirinyaga County, established in 2023.
 						</p>
+						<ul className="space-y-4">
+							{benefits.map((benefit) => (
+								<li
+									key={benefit}
+									className="flex items-start gap-3 text-[var(--ink)]"
+								>
+									<CircleCheck
+										className="mt-0.5 size-5 shrink-0 text-[var(--brand-dark-green)]"
+										aria-hidden="true"
+									/>
+									<span>{benefit}</span>
+								</li>
+							))}
+						</ul>
 					</div>
 				</div>
 				{/* <div>
-					<ul>
-						<li>Leveraging Technology to Reduce Waste</li>
-						<li>Boost Soil Health</li>
-						<li>Promote livestock health</li>
-					</ul>
+					
 					<button type="button">More About Us</button>
 					<div>
 						<p>Recycled waste</p>
