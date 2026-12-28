@@ -15,14 +15,10 @@ const benefits = [
 	'Promote livestock health',
 ]
 
-const wasteImpact: WasteImpact = {
-	recoveredTonnesLowerBound: 9,
-	reportingYear: 2026,
-}
 const monthlyWasteIntake: MonthlyWasteIntake[] = [
-	{ month: 'Feb', tonnes: 3500 },
-	{ month: 'Mar', tonnes: 4000 },
-	{ month: 'Apr', tonnes: 1600 },
+	{ month: 'Feb', tonnes: 3.5 },
+	{ month: 'Mar', tonnes: 4 },
+	{ month: 'Apr', tonnes: 1.6 },
 ]
 
 const totalTonnes = monthlyWasteIntake.reduce(
@@ -50,7 +46,7 @@ function GrowthIndicator({ growth }: { growth: number | null }) {
 
 	return (
 		<span
-			className={`inline-flex items-center gap-1 rounded-full px-2 py-1 text-xs font-semibold} ${
+			className={`inline-flex items-center gap-1 rounded-full px-2 py-1 text-xs font-semibold ${
 				growth > 0
 					? 'bg-green-100 text-green-800'
 					: growth < 0
@@ -102,16 +98,13 @@ function WasteIntakeChart({ data }: { data: MonthlyWasteIntake[] }) {
 	)
 }
 
-function ImpactMetricsCard({ metrics }: { metrics: WasteImpact | null }) {
+function ImpactMetricsCard() {
 	return (
 		<div className="mt-4 rounded-2xl border border-white/30 bg-white/50 p-5 shadow-lg backdrop-blur-md text-[var(--brand-black)] sm:absolute sm:bottom-5 sm:left-5 sm:mt-0 sm:w-[260px]">
 			<h3 className="font-semibold text-[var(--brand-dark-green)]">
 				Environmental Impact
 			</h3>
 
-			<p className="mt-2 text-sm text-[var(--ink)]">
-				{metrics?.reportingYear} reported impact
-			</p>
 			<p className="text-3xl font-bold text-[var(--brand-dark-green)]">
 				{totalTonnes.toFixed(1)} tonnes
 			</p>
@@ -141,13 +134,10 @@ export default function AboutUsComponent() {
 							sizes="(min-width: 1024px) 50vw, 100vw"
 						/>
 
-						<ImpactMetricsCard metrics={wasteImpact} />
+						<ImpactMetricsCard />
 					</div>
-					<div id="" className="flex flex-col items-start gap-6">
-						<p
-							id=""
-							className="w-fit rounded-full bg-[var(--brand-light-green)] px-6 py-2 font-semibold text-[var(--brand-black)]"
-						>
+					<div className="flex flex-col items-start gap-6">
+						<p className="w-fit rounded-full bg-[var(--brand-light-green)] px-6 py-2 font-semibold text-[var(--brand-black)]">
 							About Us
 						</p>
 						<h2
@@ -156,10 +146,7 @@ export default function AboutUsComponent() {
 						>
 							Transforming Waste into Thriving Farms
 						</h2>
-						<p
-							id=""
-							className="text-base leading-relaxed text-[var(--ink)] sm:text-lg"
-						>
+						<p className="text-base leading-relaxed text-[var(--ink)] sm:text-lg">
 							SoilAid Technologies is a sustainability company
 							based in Kirinyaga County, established in 2023.
 						</p>
