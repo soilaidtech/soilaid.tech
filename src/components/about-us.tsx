@@ -1,10 +1,6 @@
 import Image from 'next/image'
 import { CircleCheck, TrendingUp, TrendingDown, Minus } from 'lucide-react'
 
-type WasteImpact = {
-	recoveredTonnesLowerBound: number
-	reportingYear: number
-}
 type MonthlyWasteIntake = {
 	month: string
 	tonnes: number
@@ -84,11 +80,17 @@ function WasteIntakeChart({ data }: { data: MonthlyWasteIntake[] }) {
 					</div>
 				))}
 			</div>
-			<div className="mt-2 flex justify-between">
+			<div className="mt-2 flex gap-2">
 				{data.map((item) => (
-					<span key={item.month} className="text-xs">
-						{item.month}
-					</span>
+					<div
+						key={item.month}
+						className="flex-1 text-center text-xs"
+					>
+						<span>{item.month}</span>
+						<span className="block font-medium">
+							{item.tonnes} t
+						</span>
+					</div>
 				))}
 			</div>
 			<figcaption className="mt-2 text-xs">
@@ -108,6 +110,7 @@ function ImpactMetricsCard() {
 			<p className="text-3xl font-bold text-[var(--brand-dark-green)]">
 				{totalTonnes.toFixed(1)} tonnes
 			</p>
+			<p className="text-xs">Waste received · February–April 2026</p>
 			<GrowthIndicator growth={growth} />
 			<p className="text-xs">April vs March 2026</p>
 			<WasteIntakeChart data={monthlyWasteIntake} />
