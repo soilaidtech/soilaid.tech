@@ -7,6 +7,35 @@ const benefits = [
 	'Promote livestock health',
 ]
 
+type WasteImpact = {
+	recoveredTonnesLowerBound: number
+	reportingYear: number
+}
+
+const wasteImpact: WasteImpact = {
+	recoveredTonnesLowerBound: 9,
+	reportingYear: 2026,
+}
+
+function ImpactMetricsCard({ metrics }: { metrics: WasteImpact | null }) {
+	return (
+		<div className="mt-4 rounded-2xl bg-white p-5 text-[var(--brand-black)] shadow-lg sm:absolute sm:bottom-5 sm:left-5 sm:mt-0 sm:w-[260px]">
+			<h3 className="font-semibold text-[var(--brand-dark-green)]">
+				Environmental Impact
+			</h3>
+			<dl className="mt-3">
+				<dt className="text-sm">Total waste recovered</dt>
+				<dd className="mt-1 text-3xl font-bold tabular-nums text-[var(--brand-dark-green)]">
+					{metrics?.recoveredTonnesLowerBound}+ tonnes
+				</dd>
+			</dl>
+			<p className="mt-2 text-sm text-[var(--ink)]">
+				{metrics?.reportingYear} reported impact
+			</p>
+		</div>
+	)
+}
+
 export default function AboutUsComponent() {
 	return (
 		<section
@@ -25,6 +54,8 @@ export default function AboutUsComponent() {
 							className="aspect-square w-full rounded-[20px] max-w-[650px] object-cover"
 							sizes="(min-width: 1024px) 50vw, 100vw"
 						/>
+
+						<ImpactMetricsCard metrics={wasteImpact} />
 					</div>
 					<div id="" className="flex flex-col items-start gap-6">
 						<p
@@ -62,17 +93,6 @@ export default function AboutUsComponent() {
 						</ul>
 					</div>
 				</div>
-				{/* <div>
-					
-					<button type="button">More About Us</button>
-					<div>
-						<p>Recycled waste</p>
-						<p>Total Tonnes Recycled</p>
-						<p>2,453</p>
-						<ArrowUp /> 80%
-						<div>GRAPH</div>
-					</div>
-				</div> */}
 			</div>
 		</section>
 	)
