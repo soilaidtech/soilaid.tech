@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import { CircleCheck, TrendingUp, TrendingDown, Minus } from 'lucide-react'
+import Link from 'next/link'
 
 type MonthlyWasteIntake = {
 	month: string
@@ -167,6 +168,9 @@ export default function AboutUsComponent() {
 								</li>
 							))}
 						</ul>
+						<Link href="/about-us" className="btn btn-primary">
+							More About Us
+						</Link>
 					</div>
 				</div>
 			</div>
