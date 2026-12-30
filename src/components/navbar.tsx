@@ -13,7 +13,7 @@ export default function Navbar() {
 						<Link href="/">Home</Link>
 					</li>
 					<li>
-						<Link href="/about">Who We Are</Link>
+						<Link href="/about-us">Who We Are</Link>
 					</li>
 					<li>
 						<Link href="/partners">Our Partners</Link>
